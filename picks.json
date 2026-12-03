@@ -1,0 +1,220 @@
+{
+  "updated": "Thu Dec 3, 18:48 UTC",
+  "picks": [
+    {
+      "away": "San Francisco 49ers",
+      "home": "New York Giants",
+      "commence": "2026-12-06T18:00:00Z",
+      "market": "totals",
+      "pick": "Under",
+      "point": 46.5,
+      "price": -105,
+      "book": "FanDuel",
+      "stake": 9.88,
+      "win_chance": 0.5507649513212796,
+      "ev": 0.07530300019868863,
+      "why": "There's a quarterback change in this game, which has historically favored the under (0.5 pts). 9 mph wind is forecast, which keeps scoring down (0.7 pts).",
+      "injuries": []
+    },
+    {
+      "away": "Washington Commanders",
+      "home": "Tennessee Titans",
+      "commence": "2026-12-06T18:00:00Z",
+      "market": "totals",
+      "pick": "Under",
+      "point": 44.5,
+      "price": -106,
+      "book": "DraftKings",
+      "stake": 9.68,
+      "win_chance": 0.5521821631878558,
+      "ev": 0.07310873223300285,
+      "why": "16 mph wind is forecast, which keeps scoring down (1.2 pts).",
+      "injuries": [
+        {
+          "team": "Commanders",
+          "name": "Amik Robertson",
+          "pos": "CB",
+          "status": "Out",
+          "pts": -0.7
+        }
+      ]
+    },
+    {
+      "away": "Cincinnati Bengals",
+      "home": "Cleveland Browns",
+      "commence": "2026-12-06T18:00:00Z",
+      "market": "totals",
+      "pick": "Under",
+      "point": 41.5,
+      "price": -105,
+      "book": "FanDuel",
+      "stake": 8.64,
+      "win_chance": 0.5459411239964318,
+      "ev": 0.06588505161208114,
+      "why": "There's a quarterback change in this game, which has historically favored the under (0.5 pts). It's a division game, which has historically favored the under (0.3 pts). 15 mph wind is forecast, which keeps scoring down (1.2 pts).",
+      "injuries": [
+        {
+          "team": "Bengals",
+          "name": "Dalton Risner",
+          "pos": "G",
+          "status": "Out",
+          "pts": -0.5
+        },
+        {
+          "team": "Bengals",
+          "name": "Tee Higgins",
+          "pos": "WR",
+          "status": "Questionable",
+          "pts": -0.2
+        },
+        {
+          "team": "Browns",
+          "name": "Deshaun Watson",
+          "pos": "QB",
+          "status": "IR",
+          "pts": null,
+          "note": "Sanders starting"
+        },
+        {
+          "team": "Browns",
+          "name": "Derek Barnett",
+          "pos": "DE",
+          "status": "Out",
+          "pts": -0.3
+        },
+        {
+          "team": "Browns",
+          "name": "Austin Barber",
+          "pos": "G",
+          "status": "Questionable",
+          "pts": -0.2
+        },
+        {
+          "team": "Browns",
+          "name": "Denzel Boston",
+          "pos": "WR",
+          "status": "Questionable",
+          "pts": -0.2
+        }
+      ]
+    },
+    {
+      "away": "Miami Dolphins",
+      "home": "Denver Broncos",
+      "commence": "2026-12-06T21:05:00Z",
+      "market": "spreads",
+      "pick": "Miami Dolphins",
+      "point": 16.5,
+      "price": -106,
+      "book": "FanDuel",
+      "stake": 3.97,
+      "win_chance": 0.545374449339207,
+      "ev": 0.059878646829024884,
+      "why": "The model has the Dolphins losing by only 11.1, and they're getting 16.5, so they cover unless they lose by 17 or more (5.4 pts of room). Working against it: starting an inexperienced backup QB themselves (3.9), the Broncos' home field (1.9).",
+      "injuries": [
+        {
+          "team": "Dolphins",
+          "name": "Malik Willis",
+          "pos": "QB",
+          "status": "IR",
+          "pts": null,
+          "note": "McCord starting"
+        },
+        {
+          "team": "Dolphins",
+          "name": "Malik Washington",
+          "pos": "WR",
+          "status": "IR",
+          "pts": -0.5
+        },
+        {
+          "team": "Dolphins",
+          "name": "Jordan Phillips",
+          "pos": "DL",
+          "status": "IR",
+          "pts": -0.3
+        },
+        {
+          "team": "Broncos",
+          "name": "Taylor Rapp",
+          "pos": "S",
+          "status": "Out",
+          "pts": -0.6
+        },
+        {
+          "team": "Broncos",
+          "name": "Sai'vion Jones",
+          "pos": "DL",
+          "status": "IR",
+          "pts": -0.3
+        },
+        {
+          "team": "Broncos",
+          "name": "Eyioma Uwazurike",
+          "pos": "DL",
+          "status": "IR",
+          "pts": -0.3
+        }
+      ]
+    },
+    {
+      "away": "Carolina Panthers",
+      "home": "Minnesota Vikings",
+      "commence": "2026-12-06T21:25:00Z",
+      "market": "spreads",
+      "pick": "Carolina Panthers",
+      "point": 6.5,
+      "price": 100,
+      "book": "FanDuel",
+      "stake": 2.36,
+      "win_chance": 0.5188866799204772,
+      "ev": 0.037773359840954424,
+      "why": "The model has the Panthers losing by only 1.9, and they're getting 6.5, so they cover unless they lose by 7 or more (4.6 pts of room). Where the edge comes from: their passing game (+1.8), their running game (+1.1), the injury report (+1.1). Working against it: the Vikings' pass defense (3.1), the Vikings' home field (1.9).",
+      "injuries": [
+        {
+          "team": "Panthers",
+          "name": "Patrick Jones II",
+          "pos": "LB",
+          "status": "Out",
+          "pts": -0.7
+        },
+        {
+          "team": "Vikings",
+          "name": "Kyler Murray",
+          "pos": "QB",
+          "status": "Benched",
+          "pts": null,
+          "note": "Cousins starting"
+        },
+        {
+          "team": "Vikings",
+          "name": "Christian Darrisaw",
+          "pos": "T",
+          "status": "Out",
+          "pts": -0.7
+        },
+        {
+          "team": "Vikings",
+          "name": "Isaiah Rodgers",
+          "pos": "CB",
+          "status": "Out",
+          "pts": -0.5
+        },
+        {
+          "team": "Vikings",
+          "name": "Jordan Addison",
+          "pos": "WR",
+          "status": "Out",
+          "pts": -0.4
+        },
+        {
+          "team": "Vikings",
+          "name": "Harrison Smith",
+          "pos": "S",
+          "status": "Questionable",
+          "pts": -0.1
+        }
+      ]
+    }
+  ]
+}
