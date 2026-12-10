@@ -1,0 +1,126 @@
+{
+  "updated": "Thu Dec 10, 18:51 UTC",
+  "picks": [
+    {
+      "away": "Atlanta Falcons",
+      "home": "Cleveland Browns",
+      "commence": "2026-12-13T18:00:00Z",
+      "market": "totals",
+      "pick": "Under",
+      "point": 36.5,
+      "price": -114,
+      "book": "FanDuel",
+      "stake": 10.0,
+      "win_chance": 0.5952161913523459,
+      "ev": 0.11733565745089503,
+      "why": "There's a quarterback change in this game, which has historically favored the under (0.5 pts). 15 mph wind is forecast, which keeps scoring down (1.2 pts).",
+      "injuries": [
+        {
+          "team": "Falcons",
+          "name": "Michael Penix Jr.",
+          "pos": "QB",
+          "status": "Benched",
+          "pts": null,
+          "note": "Dalton starting"
+        },
+        {
+          "team": "Browns",
+          "name": "Deshaun Watson",
+          "pos": "QB",
+          "status": "IR",
+          "pts": null,
+          "note": "Sanders starting"
+        }
+      ]
+    },
+    {
+      "away": "Chicago Bears",
+      "home": "Miami Dolphins",
+      "commence": "2026-12-13T18:00:00Z",
+      "market": "totals",
+      "pick": "Under",
+      "point": 40.5,
+      "price": -106,
+      "book": "DraftKings",
+      "stake": 4.75,
+      "win_chance": 0.5330143540669856,
+      "ev": 0.03585808431885884,
+      "why": "20 mph wind is forecast, which keeps scoring down (1.6 pts).",
+      "injuries": [
+        {
+          "team": "Bears",
+          "name": "Colston Loveland",
+          "pos": "TE",
+          "status": "Out",
+          "pts": -0.5
+        },
+        {
+          "team": "Bears",
+          "name": "Darnell Wright",
+          "pos": "T",
+          "status": "Questionable",
+          "pts": -0.2
+        },
+        {
+          "team": "Dolphins",
+          "name": "Malik Willis",
+          "pos": "QB",
+          "status": "IR",
+          "pts": null,
+          "note": "McCord starting"
+        }
+      ]
+    },
+    {
+      "away": "New York Giants",
+      "home": "Seattle Seahawks",
+      "commence": "2026-12-13T21:25:00Z",
+      "market": "h2h",
+      "pick": "New York Giants",
+      "point": null,
+      "price": 295,
+      "book": "FanDuel",
+      "stake": 2.72,
+      "win_chance": 0.26950503585630226,
+      "ev": 0.0640243683127778,
+      "why": "FanDuel pays +295 on the Giants, which needs a 25% win chance; we make it 27%. The market has them as 8.0-point underdogs; the model has them losing by only 2.1. Where the edge comes from: the injury report (+1.3), McCarthy over Darnold at quarterback (+1.2). Working against it: the Seahawks' pass defense (2.3), the Seahawks' home field (2.0).",
+      "injuries": [
+        {
+          "team": "Giants",
+          "name": "Greg Newsome II",
+          "pos": "DB",
+          "status": "IR",
+          "pts": -0.2
+        },
+        {
+          "team": "Seahawks",
+          "name": "Anthony Bradford",
+          "pos": "G",
+          "status": "Out",
+          "pts": -0.5
+        },
+        {
+          "team": "Seahawks",
+          "name": "Abraham Lucas",
+          "pos": "T",
+          "status": "Out",
+          "pts": -0.4
+        },
+        {
+          "team": "Seahawks",
+          "name": "Jarran Reed",
+          "pos": "DT",
+          "status": "Out",
+          "pts": -0.4
+        },
+        {
+          "team": "Seahawks",
+          "name": "Jadarian Price",
+          "pos": "RB",
+          "status": "Out",
+          "pts": -0.3
+        }
+      ]
+    }
+  ]
+}
