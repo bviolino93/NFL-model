@@ -1,0 +1,75 @@
+{
+  "updated": "Thu Dec 24, 18:51 UTC",
+  "picks": [
+    {
+      "away": "Los Angeles Chargers",
+      "home": "Miami Dolphins",
+      "commence": "2026-12-27T18:00:00Z",
+      "market": "spreads",
+      "pick": "Miami Dolphins",
+      "point": 3.5,
+      "price": 100,
+      "book": "FanDuel",
+      "stake": 2.99,
+      "win_chance": 0.5238938053097345,
+      "ev": 0.04778761061946901,
+      "why": "The model has the Dolphins winning by 2.6, and they're getting 3.5, so they cover unless they lose by 4 or more (6.1 pts of room). Where the edge comes from: home field (+2.0), their passing game (+0.6).",
+      "injuries": [
+        {
+          "team": "Dolphins",
+          "name": "Malik Willis",
+          "pos": "QB",
+          "status": "Benched",
+          "pts": null,
+          "note": "McCord starting"
+        },
+        {
+          "team": "Dolphins",
+          "name": "Chris Johnson",
+          "pos": "DB",
+          "status": "IR",
+          "pts": -0.5
+        },
+        {
+          "team": "Dolphins",
+          "name": "Chukwuebuka Godrick",
+          "pos": "OL",
+          "status": "IR",
+          "pts": -0.3
+        }
+      ]
+    },
+    {
+      "away": "Cleveland Browns",
+      "home": "Baltimore Ravens",
+      "commence": "2026-12-27T18:00:00Z",
+      "market": "totals",
+      "pick": "Under",
+      "point": 41.5,
+      "price": -115,
+      "book": "FanDuel",
+      "stake": 3.16,
+      "win_chance": 0.5466549295774648,
+      "ev": 0.02200704225352107,
+      "why": "It's a division game, which has historically favored the under (0.3 pts). 9 mph wind is forecast, which keeps scoring down (0.7 pts).",
+      "injuries": [
+        {
+          "team": "Browns",
+          "name": "Deshaun Watson",
+          "pos": "QB",
+          "status": "IR",
+          "pts": null,
+          "note": "Sanders starting"
+        },
+        {
+          "team": "Ravens",
+          "name": "Lamar Jackson",
+          "pos": "QB",
+          "status": "IR",
+          "pts": null,
+          "note": "Brissett starting"
+        }
+      ]
+    }
+  ]
+}
