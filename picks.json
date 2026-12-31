@@ -1,0 +1,249 @@
+{
+  "updated": "Thu Dec 31, 18:51 UTC",
+  "picks": [
+    {
+      "away": "Buffalo Bills",
+      "home": "Miami Dolphins",
+      "commence": "2027-01-03T18:01:00Z",
+      "market": "spreads",
+      "pick": "Miami Dolphins",
+      "point": 16.5,
+      "price": -105,
+      "book": "FanDuel",
+      "stake": 4.12,
+      "win_chance": 0.5443247721623861,
+      "ev": 0.06272931707894414,
+      "why": "The model has the Dolphins losing by only 9.4, and they're getting 16.5, so they cover unless they lose by 17 or more (7.1 pts of room). Where the edge comes from: home field (+2.0). Working against it: the Bills' passing game (4.2), Allen over McCord at quarterback (3.9).",
+      "injuries": [
+        {
+          "team": "Bills",
+          "name": "Dee Alford",
+          "pos": "DB",
+          "status": "IR",
+          "pts": -0.3
+        },
+        {
+          "team": "Dolphins",
+          "name": "Malik Willis",
+          "pos": "QB",
+          "status": "IR",
+          "pts": null,
+          "note": "McCord starting"
+        },
+        {
+          "team": "Dolphins",
+          "name": "Jaylin Simpson",
+          "pos": "DB",
+          "status": "IR",
+          "pts": -0.3
+        },
+        {
+          "team": "Dolphins",
+          "name": "Chukwuebuka Godrick",
+          "pos": "OL",
+          "status": "IR",
+          "pts": -0.2
+        }
+      ]
+    },
+    {
+      "away": "Pittsburgh Steelers",
+      "home": "Tennessee Titans",
+      "commence": "2027-01-03T18:01:00Z",
+      "market": "spreads",
+      "pick": "Tennessee Titans",
+      "point": 2.5,
+      "price": -102,
+      "book": "DraftKings",
+      "stake": 3.52,
+      "win_chance": 0.5327868852459017,
+      "ev": 0.05512696882031509,
+      "why": "The model has the Titans winning by 2.9, and they're getting 2.5, so they cover unless they lose by 3 or more (5.4 pts of room). Where the edge comes from: the Steelers starting an inexperienced backup QB (+3.9), their passing game (+2.0), home field (+2.0), Ward over Howard at quarterback (+1.1). Working against it: the Steelers' pass defense (4.3), the Steelers' run defense (1.3).",
+      "injuries": [
+        {
+          "team": "Steelers",
+          "name": "Aaron Rodgers",
+          "pos": "QB",
+          "status": "Out",
+          "pts": null,
+          "note": "Howard starting"
+        },
+        {
+          "team": "Steelers",
+          "name": "Keeanu Benton",
+          "pos": "DL",
+          "status": "IR",
+          "pts": -0.5
+        },
+        {
+          "team": "Titans",
+          "name": "Carnell Tate",
+          "pos": "WR",
+          "status": "Out",
+          "pts": -0.5
+        },
+        {
+          "team": "Titans",
+          "name": "John Franklin-Myers",
+          "pos": "DE",
+          "status": "Out",
+          "pts": -0.3
+        }
+      ]
+    },
+    {
+      "away": "Minnesota Vikings",
+      "home": "New York Jets",
+      "commence": "2027-01-03T18:01:00Z",
+      "market": "spreads",
+      "pick": "New York Jets",
+      "point": 4.5,
+      "price": -120,
+      "book": "FanDuel",
+      "stake": 3.62,
+      "win_chance": 0.5718157181571816,
+      "ev": 0.04832881662149957,
+      "why": "The model has the Jets winning by 1.8, and they're getting 4.5, so they cover unless they lose by 5 or more (6.3 pts of room). Where the edge comes from: their passing game (+2.1), home field (+2.0), the injury report (+0.7). Working against it: the Vikings' pass defense (3.2).",
+      "injuries": [
+        {
+          "team": "Vikings",
+          "name": "Kyle Van Noy",
+          "pos": "LB",
+          "status": "Out",
+          "pts": -0.5
+        },
+        {
+          "team": "Vikings",
+          "name": "Andrew Van Ginkel",
+          "pos": "LB",
+          "status": "IR",
+          "pts": -0.3
+        },
+        {
+          "team": "Vikings",
+          "name": "James Pierre",
+          "pos": "CB",
+          "status": "Questionable",
+          "pts": -0.2
+        },
+        {
+          "team": "Jets",
+          "name": "Jordan Meredith",
+          "pos": "OL",
+          "status": "IR",
+          "pts": -0.2
+        }
+      ]
+    },
+    {
+      "away": "Philadelphia Eagles",
+      "home": "San Francisco 49ers",
+      "commence": "2027-01-03T21:26:00Z",
+      "market": "spreads",
+      "pick": "San Francisco 49ers",
+      "point": -16.5,
+      "price": -114,
+      "book": "DraftKings",
+      "stake": 2.4,
+      "win_chance": 0.5506108202443281,
+      "ev": 0.033602767827071944,
+      "why": "The model has the 49ers winning by 22.4, 5.9 more than the 16.5 they're giving. Where the edge comes from: their passing game (+5.8), their quarterback (+5.3), the Eagles starting an inexperienced backup QB (+3.9), their pass defense (+2.9).",
+      "injuries": [
+        {
+          "team": "Eagles",
+          "name": "Jeremiah Trotter Jr.",
+          "pos": "LB",
+          "status": "IR",
+          "pts": -0.4
+        },
+        {
+          "team": "Eagles",
+          "name": "Byron Young",
+          "pos": "DL",
+          "status": "IR",
+          "pts": -0.4
+        },
+        {
+          "team": "Eagles",
+          "name": "Saquon Barkley",
+          "pos": "RB",
+          "status": "IR",
+          "pts": -0.3
+        },
+        {
+          "team": "49ers",
+          "name": "Romello Height",
+          "pos": "DL",
+          "status": "IR",
+          "pts": -0.4
+        }
+      ]
+    },
+    {
+      "away": "Baltimore Ravens",
+      "home": "Cincinnati Bengals",
+      "commence": "2027-01-01T01:16:00Z",
+      "market": "totals",
+      "pick": "Over",
+      "point": 51.5,
+      "price": -113,
+      "book": "DraftKings",
+      "stake": 4.12,
+      "win_chance": 0.5459882583170255,
+      "ev": 0.02916370815510111,
+      "why": "Both defenses are missing regulars, which has historically favored the over (0.9 pts). It's a late-season game, which has historically favored the over (0.5 pts). Both offenses are missing regulars, which has historically favored the over (0.2 pts).",
+      "injuries": [
+        {
+          "team": "Ravens",
+          "name": "Lamar Jackson",
+          "pos": "QB",
+          "status": "IR",
+          "pts": null,
+          "note": "Brissett starting"
+        },
+        {
+          "team": "Ravens",
+          "name": "Kyle Hamilton",
+          "pos": "S",
+          "status": "Out",
+          "pts": -0.8
+        },
+        {
+          "team": "Ravens",
+          "name": "Ronnie Stanley",
+          "pos": "T",
+          "status": "Out",
+          "pts": -0.7
+        },
+        {
+          "team": "Ravens",
+          "name": "Marlon Humphrey",
+          "pos": "CB",
+          "status": "Out",
+          "pts": -0.6
+        },
+        {
+          "team": "Bengals",
+          "name": "Daxton Hill",
+          "pos": "CB",
+          "status": "Out",
+          "pts": -0.8
+        },
+        {
+          "team": "Bengals",
+          "name": "Dalton Risner",
+          "pos": "G",
+          "status": "Out",
+          "pts": -0.7
+        },
+        {
+          "team": "Bengals",
+          "name": "Swayze Bozeman",
+          "pos": "LB",
+          "status": "Out",
+          "pts": -0.3
+        }
+      ]
+    }
+  ]
+}
